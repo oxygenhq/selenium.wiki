@@ -6,4 +6,5 @@ Steps:
 * chocolatey v0.10.15 must be installed  
 * choco install buck  
 * go selenium-server-standalone  
-selenium-server-standalone location: buck-out\gen\java\server\src\org\openqa\grid\selenium\selenium.jar 
+
+selenium-server-standalone location: buck-out\gen\java\server\src\org\openqa\grid\selenium\selenium.jar  
